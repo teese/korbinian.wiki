@@ -1,0 +1,1 @@
+follow our recommendations for Eccpy: https://github.com/teese/eccpy/wiki/Installing-python
