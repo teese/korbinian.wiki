@@ -9,17 +9,17 @@
 * download BLAST exe. Install.
 
 * WINDOWS: add the BLAST bin directory to your system environmental variables, and test by running
-    * psiblast -help
+    * `psiblast -help`
  
 * (don't??) run the makeblastdb in colorconsole, as it can give an error due to "-" characters!
 
-* makeblastdb –in vertebra90.fasta -dbtype "prot"
+*` makeblastdb –in vertebra90.fasta -dbtype "prot"`
    * For uniref90 this can take ~1 hour, depending on your system.
 
 * create a folder with a fasta file for each protein in your protein list, for which you want a TMSEG prediction
 * use the run_psiblast_on_fasta_queries_in_folder 
    * create a folder with a fasta file for each protein in your protein list, for which you want a TMSEG prediction
-   * the funtion runs PSIBLAST, and converts the full output into tarballs that can be used for other purposes later, if desired
+   * the function runs PSIBLAST, and converts the full output into tarballs that can be used for other purposes later, if desired
    * move TMSEG output text files to appropriate "predictions" subfolder, e.g. "D:\databases\predictions\Q9\Q99393_TMSEG.txt"
 
 You could alsofollow the BLAST instructions on the TMSEG page of the Rostlab wiki.
@@ -28,6 +28,10 @@ But ADD:
 ![psiblast_time_vs_threads](https://github.com/teese/eccpy/blob/master/docs/images/psiblast_time_vs_threads.png)
 2) output the normal PSSM and the XML, not just the ascii pssm
 3) add a maximum number of target sequences, if desired (~3000 is probably enough)
+
+```
+psiblast -query D:\Schweris\Projects\Programming\Python\files\learning\BLAST\BLASTp\query_seqs\P22303.fasta -db D:\Databases\uniref\uniref90.fasta -out_pssm D:\Databases\BLAST\PSI\uniref90\P2\P22303.pssm -out_ascii_pssm D:\Databases\BLAST\PSI\uniref90\P2\P22303_ascii.pssm -out D:\Databases\BLAST\PSI\uniref90\P2\P22303_BLAST.xml -evalue 1e-3 -inclusion_ethresh 1e-3 -num_iterations 3 -use_sw_tback -seg no -max_target_seqs 3000 -num_threads 10
+```
 
 * Run TMSEG using the PSIBLAST PSSM as input, as in the TMSEG instructions.
 * When "TMSEG" is listed as the "TM_def" for that list of proteins, korbinian will look for the TMSEG prediction
