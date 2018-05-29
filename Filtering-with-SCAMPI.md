@@ -3,13 +3,13 @@
 * upload your file by klicking the "Choose File" icon
 * click Submit SCAMPI-single
 
-![folder example](https://github.com/teese/eccpy/blob/master/docs/images/scampi_single_submit.png)
+![scampi_single_submit](https://github.com/teese/eccpy/blob/master/docs/images/scampi_single_submit.png)
 
 
 now your query will be processed
 download the output files (red arrows) and save them under their original name in the folder containing the original query
 
-![folder example](https://github.com/teese/eccpy/blob/master/docs/images/scampi_result_download.png)
+![scampi_result_download](https://github.com/teese/eccpy/blob/master/docs/images/scampi_result_download.png)
 
 Korbinian will check if these files exist during the protein list creation.
 If they exist, non-membranous proteins according to SCAMPI will be excluded.
