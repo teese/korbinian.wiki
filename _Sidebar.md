@@ -13,5 +13,11 @@ _![korbinian logo](https://github.com/teese/korbinian/blob/master/docs/logo/to_b
 **Using korbinian**
 * [[korbinian usage snapshot]]
 
+**Creating a good list of proteins**
+* [[UniProt download]]
+* [[Filtering with SCAMPI]]
+* [[Getting TMD regions with TMSEG]]
+* [[Filtering with SignalP]]
+
 **Troubleshooting**
 * [[Troubleshooting]]
