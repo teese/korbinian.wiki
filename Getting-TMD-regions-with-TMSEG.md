@@ -57,3 +57,7 @@ But ADD:
     1111111111111111111
     HHHHHHHHHHHHHHHHHHH222
 ```
+
+* for korbinian, TMSEG is a filter and a topology determination
+    * proteins will be excluded if they do not contain a TMD region
+    * TMD start and end will be determined from TMSEG
