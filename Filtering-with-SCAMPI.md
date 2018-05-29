@@ -3,11 +3,10 @@
 * upload your file by klicking the "Choose File" icon
 * click Submit SCAMPI-single
 
-![scampi_single_submit] https://raw.githubusercontent.com/teese/korbinian/master/korbinian/docs/images/scampi_single_submit.png)
+![scampi_single_submit](https://raw.githubusercontent.com/teese/korbinian/master/korbinian/docs/images/scampi_single_submit.png)
 
-
-now your query will be processed
-download the output files (red arrows) and save them under their original name in the folder containing the original query
+*now your query will be processed
+*download the output files (red arrows) and save them under their original name in the folder containing the original query
 
 ![scampi_result_download](https://raw.githubusercontent.com/teese/korbinian/master/korbinian/docs/images/scampi_result_download.png)
 
