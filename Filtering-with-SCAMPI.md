@@ -1,0 +1,6 @@
+* generate input file for online tool using "generate_scampi_input_files" in the korbinian module: this will generate a file in FASTA format holding the accession numbers of the proteins and their full sequences (saved in "summaries/XX/ListXX_SCAMPI/ListXX_fasta_for_scampi.txt", where XX is the list number (e.g. 02))
+* navigate to http://scampi.bioinfo.se to access the online tool for SCAMPI
+* upload your file by klicking the "Choose File" icon
+* click Submit SCAMPI-single
+
+![folder example](https://github.com/teese/eccpy/blob/master/docs/images/scampi_single_submit.png)
