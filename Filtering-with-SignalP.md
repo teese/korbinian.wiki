@@ -9,3 +9,8 @@
 * change cut-off values to User-Defined
     * 0.3 D-cutoff for SignalP-noTM networks
     * D-cutoff for SignalP-TM networks
+* download the "gff.txt" output file
+   * scroll down to the bottom of the SignalP output page
+   * download "gff file of processed entries"
+   * save in the summaries folder as "gff.txt", e.g. "D:\databases\summaries\XX\ListXX_predictions\SignalP\gff.txt"
+   * korbinian will conduct signalp filtering if gff.txt file exists
