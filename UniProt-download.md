@@ -4,7 +4,7 @@
 * human polytopic
     * `locations:(location:"Multi-pass membrane protein [SL-9909]") AND organism:"Homo sapiens (Human) [9606]" AND proteome:up000005640`
 
-![uniprot_query_and_flatfile_download](https://raw.githubusercontent.com/teese/korbinian/master/korbinian/docs/images/uniprot_query_and_flatfile_download.png)
+![uniprot_query_and_flatfile_download](https://raw.githubusercontent.com/teese/korbinian/master/korbinian/docs/images/uniprot_query_and_flatfile_download2.png)
 
 # UniRef redundancy reduction method
 * save the following in the uniprot/selected folder
@@ -12,7 +12,7 @@
    * redundant csv (tab) of all proteins (e.g. List01_redundant_list_uniprot_acc.tab
 * click the "50%" on the bottom left of the uniprot website to get UniRef clusters
 
-![uniref_cluster_tab_download](https://raw.githubusercontent.com/teese/korbinian/master/korbinian/docs/images/uniref_cluster_tab_download.png)
+![uniref_cluster_tab_download](https://raw.githubusercontent.com/teese/korbinian/master/korbinian/docs/images/uniref_cluster_tab_download2.png)
 
 
 * save the following in the uniprot/selected folder
