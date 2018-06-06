@@ -13,7 +13,7 @@ _![korbinian logo](https://github.com/teese/korbinian/blob/master/docs/logo/to_b
 **Using korbinian**
 * [[korbinian usage snapshot]]
 
-**Creating a good list of proteins**
+**Preparing list of proteins**
 * [[UniProt download]]
 * [[Create protein list from UniProt]]
 * [[Filtering with SCAMPI]]
