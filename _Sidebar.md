@@ -19,7 +19,7 @@ _![korbinian logo](https://github.com/teese/korbinian/blob/master/docs/logo/to_b
 * [[Filtering with SCAMPI]]
 * [[Getting TMD regions with TMSEG]]
 * [[Filtering with SignalP]]
-* [[Apply filtering to protein list]]
+* [[Prepare protein list]]
 
 **Troubleshooting**
 * [[Troubleshooting]]
