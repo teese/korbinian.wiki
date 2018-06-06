@@ -1,8 +1,8 @@
 * flatfiles are downloaded from UniProt website
 * human bitopic
-    * `locations:(location:"Single-pass membrane protein [SL-9904]") AND organism:"Homo sapiens (Human) [9606]"`
+    * `locations:(location:"Single-pass membrane protein [SL-9904]") AND organism:"Homo sapiens (Human) [9606]" AND proteome:up000005640`
 * human polytopic
-    * `locations:(location:"Multi-pass membrane protein [SL-9909]") AND organism:"Homo sapiens (Human) [9606]"`
+    * `locations:(location:"Multi-pass membrane protein [SL-9909]") AND organism:"Homo sapiens (Human) [9606]" AND proteome:up000005640`
 
 ![uniprot_query_and_flatfile_download](https://raw.githubusercontent.com/teese/korbinian/master/korbinian/docs/images/uniprot_query_and_flatfile_download.png)
 
