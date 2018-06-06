@@ -4,11 +4,11 @@ _![korbinian logo](https://github.com/teese/korbinian/blob/master/docs/logo/to_b
 * [[Installing python]]
 * [[Updating python]]
 * [[Win environmental variables]]
-* [[Setup file directories]]
+
 
 **Getting started**
 * [[Create a settings file]]
-
+* [[Setup file directories]]
 
 **Using korbinian**
 * [[korbinian usage snapshot]]
