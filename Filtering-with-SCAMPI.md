@@ -12,3 +12,5 @@
 
 Korbinian will check if these files exist during the protein list creation.
 If they exist, non-membranous proteins according to SCAMPI will be excluded.
+
+* Note you can also [[Setup Standalone SCAMPI]] on a unix system, rather than using the online server
