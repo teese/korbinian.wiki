@@ -17,6 +17,7 @@
    * korbinian will conduct signalp filtering if gff.txt file exists
 
 * IF YOU HAVE MORE THAN 2000 PROTEINS IN YOUR LIST
+  * Follow the instructions for [[Standalone SignalP setup]]
   * SignalP accepts a max of 2000 proteins in the web server
   * split your fasta file up into 2000-protein "chunks"
   * run signalP separately for each fasta file
